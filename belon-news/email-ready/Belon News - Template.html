@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<!--
+=====================================================================================
+ BELON NEWS — TEMPLATE DE E-MAIL (HTML compatível com Gmail, Outlook e Apple Mail)
+=====================================================================================
+ COMO USAR
+ 1. Copie este arquivo e renomeie: "Belon News - Edicao NN - Email Ready.html".
+ 2. Troque todos os marcadores {{ASSIM}} pelo conteúdo da edição. Os scripts avisam
+    se algum marcador ficar para trás.
+ 3. Imagens: salve JPG/PNG otimizados (até ~150 KB cada) na pasta "assets" e, na tag <img>,
+    troque o src="data:..." (bloco bege de exemplo) por src="cid:NOME-DO-ARQUIVO.jpg@belon-news".
+    Ex.: assets/capa-livro.jpg  ->  src="cid:capa-livro.jpg@belon-news"
+    Tamanhos: foto em dupla 548 x 342 px, capa de livro 208 x 309 px. Preencha sempre o alt="".
+    Para ver as imagens antes de enviar, gere a prévia (3 - Gerar Previa e EML.bat).
+ 4. Blocos: cada seção está entre "INÍCIO BLOCO" e "FIM BLOCO". Para repetir, copie
+    o bloco inteiro; para remover, apague o bloco inteiro (inclusive o separador • • •).
+ 5. Negrito: <b>texto</b> · Itálico: <i>texto</i> · Link: copie um <a ...>…</a> existente
+    e troque o href e o texto. Destaque bege: copie um <span class="ph" ...>…</span>.
+    Caracteres especiais: escreva "&amp;" no lugar de "&" dentro de textos e links.
+ 6. Mantenha o HTML abaixo de ~80 KB (o Gmail corta mensagens acima de ~102 KB).
+ 7. Crie o .txt da edição (texto puro), gere a prévia e siga o README.md para enviar.
+ MARCADORES PRINCIPAIS
+ {{EDICAO_NUMERO}} ex.: 02 · {{DATA_EXTENSO}} ex.: Segunda-feira, 21 de dezembro de 2026
+ {{DATA_CURTA}} ex.: 21 de dezembro de 2026 · {{TEMPO_LEITURA}} ex.: 8 minutos
+ {{PREHEADER}} frase de até ~110 caracteres que aparece ao lado do assunto na caixa de entrada.
+ O ASSUNTO do e-mail é o conteúdo da tag <title> abaixo.
+=====================================================================================
+-->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="format-detection" content="telephone=no, date=no, address=no, email=no, url=no">
+<meta name="color-scheme" content="light dark">
+<meta name="supported-color-schemes" content="light dark">
+<title>Belon News · Edição nº {{EDICAO_NUMERO}} · {{DATA_CURTA}}</title>
+<!--[if !mso]><!--><link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&amp;family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><!--<![endif]-->
+<!--[if mso]>
+<noscript><xml><o:OfficeDocumentSettings><o:AllowPNG/><o:PixelsPerInch>96</o:PixelsPerInch></o:OfficeDocumentSettings></xml></noscript>
+<style>
+body,table,td,p,a,span,h1,h2,div{font-family:'Segoe UI',Arial,sans-serif!important}
+.s{font-family:Georgia,'Times New Roman',serif!important}
+</style>
+<![endif]-->
+<style>
+:root{color-scheme:light dark;supported-color-schemes:light dark}
+body,table,td,a{-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%}
+table,td{mso-table-lspace:0pt;mso-table-rspace:0pt}
+img{-ms-interpolation-mode:bicubic;border:0;outline:none;text-decoration:none}
+a[x-apple-data-detectors]{color:inherit!important;text-decoration:none!important;font-size:inherit!important;font-family:inherit!important;font-weight:inherit!important;line-height:inherit!important}
+td.vb:hover{border-color:#1c1915!important}
+@media only screen and (max-width:620px){
+.wrap{padding:0!important}
+.px,.hpx{padding-left:20px!important;padding-right:20px!important}
+.box{padding:22px 20px!important}
+.stack{display:block!important;width:100%!important;max-width:100%!important;box-sizing:border-box!important}
+.np{padding-left:0!important;padding-right:0!important}
+.sl{text-align:left!important;padding-left:0!important;padding-top:8px!important}
+.sg10{padding-bottom:10px!important}.sg12{padding-bottom:12px!important}.sg16{padding-bottom:16px!important}.sg24{padding-bottom:24px!important}
+.sp12{display:block!important;width:100%!important;height:12px!important}
+.gt{border-left:0!important;border-top:2px solid #ddd6cb!important}
+.mast{font-size:40px!important;line-height:44px!important;letter-spacing:2px!important}
+.hd{font-size:26px!important;line-height:32px!important}
+.big{font-size:48px!important;line-height:48px!important}
+.arw{padding:0 14px!important}
+.num{font-size:68px!important;line-height:68px!important}
+.fimg{width:100%!important;max-width:100%!important;height:auto!important}
+}
+</style>
+<style>
+@media (prefers-color-scheme:dark){
+.bg{background-color:#0b0a09!important}
+.bp{background-color:#171512!important}
+.bs{background-color:#24211c!important}
+.bc{background-color:#3a3026!important}
+.tx,.hd{color:#efe9df!important}
+.lb,.nm{color:#e2c49f!important}
+.sr{color:#bcae9e!important}
+.ph{background-color:#4a3c2e!important;color:#ffdfb6!important}
+.lk{color:#ffdfb6!important}
+td.vb{background-color:#24211c!important;border-color:#5a4f44!important}
+a.vb{color:#efe9df!important}
+}
+</style>
+<style>
+[data-ogsc] .tx,[data-ogsc] .hd{color:#efe9df!important}
+[data-ogsc] .lb,[data-ogsc] .nm{color:#e2c49f!important}
+[data-ogsc] .sr{color:#bcae9e!important}
+[data-ogsc] .lk{color:#ffdfb6!important}
+[data-ogsb] .bp{background-color:#171512!important}
+[data-ogsb] .bs{background-color:#24211c!important}
+[data-ogsb] .bc{background-color:#3a3026!important}
+</style>
+</head>
+<body class="bg" style="margin:0;padding:0;width:100%;background-color:#eaebe6;-webkit-text-size-adjust:100%;-ms-text-size-adjust:100%;">
+<div style="display:none;font-size:1px;line-height:1px;max-height:0;max-width:0;opacity:0;overflow:hidden;mso-hide:all;">{{PREHEADER}}&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;&#847;&zwnj;&nbsp;</div>
+<div role="article" aria-roledescription="email" aria-label="Belon News, Edição nº {{EDICAO_NUMERO}}" lang="pt-BR">
+<table role="presentation" class="bg" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#eaebe6" style="background-color:#eaebe6;">
+<tr><td class="wrap" align="center" style="padding:16px;">
+<!--[if mso]><table role="presentation" align="center" width="640" cellpadding="0" cellspacing="0" border="0"><tr><td><![endif]-->
+<table role="presentation" class="bp" align="center" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#fdfcf9" style="max-width:640px;margin:0 auto;background-color:#fdfcf9;overflow-wrap:anywhere;word-break:break-word;">
+<!-- ================= INÍCIO BLOCO: CABEÇALHO (não remover) ================= -->
+<tr><td class="hpx" bgcolor="#0f0e0c" style="background-color:#0f0e0c;padding:32px 40px 28px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td class="stack" valign="top" style="font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:16px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#ffdfb6;">Edição nº {{EDICAO_NUMERO}}</td>
+<td class="stack sl" align="right" valign="top" style="font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:16px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:#ffdfb6;text-align:right;">{{DATA_EXTENSO}}</td>
+</tr>
+<tr><td colspan="2" class="stack" align="center" style="padding:22px 0 22px;text-align:center;">
+<h1 class="mast s" style="margin:0;font-family:'Libre Caslon Display',Georgia,serif;font-size:64px;line-height:66px;mso-line-height-rule:exactly;font-weight:400;letter-spacing:4px;text-transform:uppercase;color:#ffffff;">Belon News</h1>
+<p class="s" style="margin:10px 0 0;font-family:'Libre Caslon Text',Georgia,serif;font-size:18px;line-height:25px;font-style:italic;font-weight:400;color:#ffdfb6;">estratégia, gente e notícia no mesmo ritmo.</p>
+</td></tr>
+<tr><td colspan="2" class="stack" style="border-top:1px solid #635747;padding-top:16px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="stack" valign="middle">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
+<td width="40" valign="middle" style="width:40px;"><!--[if mso]><v:oval xmlns:v="urn:schemas-microsoft-com:vml" fill="true" stroke="false" style="width:40px;height:40px;v-text-anchor:middle;"><v:fill type="solid" color="#2a2622"/><v:textbox inset="0,0,0,0"><center style="font-family:Arial,sans-serif;font-size:9px;font-weight:bold;color:#ffdfb6;">EB</center></v:textbox></v:oval><![endif]--><!--[if !mso]><!--><div style="width:40px;height:40px;border-radius:50%;background-color:#2a2622;text-align:center;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:9px;line-height:40px;font-weight:700;color:#ffdfb6;">EB</div><!--<![endif]--></td>
+<td valign="middle" style="padding-left:12px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:13px;line-height:18px;font-weight:500;color:#d4d4d3;">A newsletter semanal da Érica Belon Escola de Negócios</td>
+</tr></table>
+</td>
+<td class="stack sl" align="right" valign="middle" style="padding-left:12px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:13px;line-height:18px;font-weight:500;color:#d4d4d3;text-align:right;">Tempo de leitura: {{TEMPO_LEITURA}}</td>
+</tr></table>
+</td></tr>
+</table>
+</td></tr>
+<!-- ================= FIM BLOCO: CABEÇALHO ================= -->
+<tr><td style="height:36px;font-size:0;line-height:0;">&nbsp;</td></tr>
+<!-- ================= INÍCIO BLOCO: ABERTURA ================= -->
+<tr><td class="px" style="padding:0 40px 16px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">{{ABERTURA_CATEGORIA}}</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><h2 class="hd s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">{{ABERTURA_TITULO}}</h2></td></tr>
+<!-- Parágrafo: copie a linha abaixo quantas vezes precisar. O último parágrafo do bloco usa padding 24px. -->
+<tr><td class="px" style="padding:0 40px 16px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>{{ABERTURA_SAUDACAO}}</b> {{ABERTURA_PARAGRAFO_1}}</p></td></tr>
+<tr><td class="px" style="padding:0 40px 24px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">{{ABERTURA_PARAGRAFO_2}}</p></td></tr>
+<!-- ================= FIM BLOCO: ABERTURA ================= -->
+<!-- ================= INÍCIO BLOCO: NA EDIÇÃO DE HOJE (sumário) ================= -->
+<tr><td class="px" style="padding:0 40px 24px;">
+<table role="presentation" class="bc" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffdfb6" style="background-color:#ffdfb6;">
+<tr><td class="box" style="padding:24px 28px 14px;">
+<p class="lb" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">Na edição de hoje</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px;">
+<!-- Item do sumário: copie a linha <tr>…</tr> para cada matéria -->
+<tr><td width="42" valign="baseline" class="nm s" style="width:42px;padding-bottom:10px;font-family:'Libre Caslon Display',Georgia,serif;font-size:20px;line-height:22px;color:#6e5a47;">01</td><td valign="baseline" class="tx" style="padding-bottom:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:22px;color:#2b2620;">{{SUMARIO_ITEM_1}}</td></tr>
+<tr><td width="42" valign="baseline" class="nm s" style="width:42px;padding-bottom:10px;font-family:'Libre Caslon Display',Georgia,serif;font-size:20px;line-height:22px;color:#6e5a47;">02</td><td valign="baseline" class="tx" style="padding-bottom:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:22px;color:#2b2620;">{{SUMARIO_ITEM_2}}</td></tr>
+<tr><td width="42" valign="baseline" class="nm s" style="width:42px;padding-bottom:10px;font-family:'Libre Caslon Display',Georgia,serif;font-size:20px;line-height:22px;color:#6e5a47;">03</td><td valign="baseline" class="tx" style="padding-bottom:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:22px;color:#2b2620;">{{SUMARIO_ITEM_3}}</td></tr>
+</table>
+</td></tr></table>
+</td></tr>
+<tr><td class="px" align="center" style="padding:0 40px 24px;"><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td></tr>
+<!-- ================= FIM BLOCO: NA EDIÇÃO DE HOJE ================= -->
+<!-- ================= INÍCIO BLOCO: NOTÍCIA COMPLETA =================
+     Contém: categoria, título, destaque "antes → depois" (opcional), parágrafos,
+     lista com marcadores, caixa "Olhar da consultoria" (opcional) e fontes. -->
+<tr><td class="px" style="padding:0 40px 18px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">{{NOTICIA_CATEGORIA}}</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 18px;"><h2 class="hd s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">{{NOTICIA_TITULO}}</h2></td></tr>
+<!-- Destaque "antes → depois" (opcional: apague este {R…}</td></tr> se não usar) -->
+<tr><td class="px" style="padding:0 40px 18px;">
+<table role="presentation" class="bs" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f3f1ec" style="background-color:#f3f1ec;" aria-label="{{DESTAQUE_DESCRICAO}}">
+<tr><td align="center" style="padding:28px 16px;">
+<table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0"><tr>
+<td valign="middle" class="big s" style="font-family:'Libre Caslon Display',Georgia,serif;font-size:64px;line-height:64px;mso-line-height-rule:exactly;color:#9a7655;text-decoration:line-through;">{{ANTES}}</td>
+<td valign="middle" class="arw" style="padding:0 24px;font-family:Arial,Helvetica,sans-serif;font-size:36px;line-height:36px;color:#836e58;" aria-hidden="true">&#8594;</td>
+<td valign="middle" class="big tx s" style="font-family:'Libre Caslon Display',Georgia,serif;font-size:64px;line-height:64px;mso-line-height-rule:exactly;color:#1c1915;">{{DEPOIS}}</td>
+</tr></table>
+</td></tr></table>
+</td></tr>
+<tr><td class="px" style="padding:0 40px 18px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">{{NOTICIA_PARAGRAFO}}</p></td></tr>
+<!-- Lista com marcadores (opcional) -->
+<tr><td class="px" style="padding:0 40px 18px;">
+<p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>{{LISTA_TITULO}}</b></p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:8px;">
+<tr><td width="20" valign="top" class="tx" style="width:20px;padding-bottom:6px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">&#8226;</td><td valign="top" class="tx" style="padding-bottom:6px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>{{ITEM_ROTULO}}</b> {{ITEM_TEXTO}}</td></tr>
+<tr><td width="20" valign="top" class="tx" style="width:20px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">&#8226;</td><td valign="top" class="tx" style="font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>{{ITEM_ROTULO}}</b> {{ITEM_TEXTO}}</td></tr>
+</table>
+</td></tr>
+<!-- Caixa "Olhar da consultoria" (opcional) -->
+<tr><td class="px" style="padding:0 40px 18px;">
+<table role="presentation" class="bs" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f3f1ec" style="background-color:#f3f1ec;border-top:3px solid #ae8663;">
+<tr><td class="box" style="padding:24px 28px;">
+<p class="lb" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">Olhar da consultoria</p>
+<p class="tx s" style="margin:12px 0 0;font-family:'Libre Caslon Text',Georgia,serif;font-size:22px;line-height:29px;font-weight:700;color:#1c1915;">{{CONSULTORIA_TITULO}}</p>
+<p class="tx" style="margin:12px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">{{CONSULTORIA_PARAGRAFO}}</p>
+<p class="sr" style="margin:12px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;color:#6b6157;">Por {{AUTOR_NOME}}, <span class="ph" style="background-color:#fff3df;color:#6e5a47;padding:0 4px;border-radius:3px;font-weight:600;">{{AUTOR_CARGO}}</span></p>
+</td></tr></table>
+</td></tr>
+<!-- Fontes: separe os links com " · " -->
+<tr><td class="px" style="padding:0 40px 24px;"><p class="sr" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;color:#6b6157;">Fontes: <a class="lk" href="{{FONTE_URL_1}}" style="color:#6e5a47;text-decoration:underline;">{{FONTE_NOME_1}}</a> · <a class="lk" href="{{FONTE_URL_2}}" style="color:#6e5a47;text-decoration:underline;">{{FONTE_NOME_2}}</a></p></td></tr>
+<tr><td class="px" align="center" style="padding:0 40px 24px;"><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td></tr>
+<!-- ================= FIM BLOCO: NOTÍCIA COMPLETA ================= -->
+<!-- ================= INÍCIO BLOCO: NOTÍCIA SIMPLES (categoria, título, parágrafos, fontes) ================= -->
+<tr><td class="px" style="padding:0 40px 16px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">{{NOTICIA_CATEGORIA}}</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><h2 class="hd s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">{{NOTICIA_TITULO}}</h2></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>{{INTERTITULO}}</b> {{NOTICIA_PARAGRAFO}}</p></td></tr>
+<tr><td class="px" style="padding:0 40px 24px;"><p class="sr" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;color:#6b6157;">Fonte: <a class="lk" href="{{FONTE_URL}}" style="color:#6e5a47;text-decoration:underline;">{{FONTE_NOME}}</a></p></td></tr>
+<!-- ================= FIM BLOCO: NOTÍCIA SIMPLES ================= -->
+<!-- ================= INÍCIO BLOCO: O NÚMERO DA SEMANA ================= -->
+<tr><td class="px" style="padding:0 40px 24px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#6e5a47" style="background-color:#6e5a47;">
+<tr><td class="box" style="padding:32px 40px;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ffdfb6" style="height:2px;background-color:#ffdfb6;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;color:#ffdfb6;">O número da semana</td></tr></table>
+<p style="margin:14px 0 4px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#ffdfb6;">{{NUMERO_PREFIXO}}</p>
+<p class="num s" style="margin:0;font-family:'Libre Caslon Display',Georgia,serif;font-size:96px;line-height:96px;mso-line-height-rule:exactly;font-weight:400;color:#ffffff;">{{NUMERO}}</p>
+<p class="s" style="margin:14px 0 0;font-family:'Libre Caslon Text',Georgia,serif;font-size:20px;line-height:28px;font-style:italic;font-weight:400;color:#ffffff;">{{NUMERO_LEGENDA}}</p>
+<p style="margin:14px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#ffffff;">{{NUMERO_PARAGRAFO}}</p>
+<p style="margin:14px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#ffffff;"><b>Tradução Belon:</b> {{TRADUCAO_BELON}}</p>
+<p style="margin:14px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;color:#ffdfb6;">Fontes: <a href="{{FONTE_URL}}" style="color:#ffdfb6;text-decoration:underline;">{{FONTE_NOME}}</a></p>
+</td></tr></table>
+</td></tr>
+<tr><td class="px" align="center" style="padding:0 40px 24px;"><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td></tr>
+<!-- ================= FIM BLOCO: O NÚMERO DA SEMANA ================= -->
+<!-- ================= INÍCIO BLOCO: LISTA NUMERADA + FRASE DE EFEITO ================= -->
+<tr><td class="px" style="padding:0 40px 16px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">{{CATEGORIA}}</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><h2 class="hd s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">{{TITULO}}</h2></td></tr>
+<tr><td class="px" style="padding:0 40px 4px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr><td width="36" valign="baseline" class="nm s" style="width:36px;padding-bottom:12px;font-family:'Libre Caslon Display',Georgia,serif;font-size:24px;line-height:25px;color:#9a7655;">1</td><td valign="baseline" class="tx" style="padding-bottom:12px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">{{ITEM_1}}</td></tr>
+<tr><td width="36" valign="baseline" class="nm s" style="width:36px;padding-bottom:12px;font-family:'Libre Caslon Display',Georgia,serif;font-size:24px;line-height:25px;color:#9a7655;">2</td><td valign="baseline" class="tx" style="padding-bottom:12px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">{{ITEM_2}}</td></tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><p class="tx s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:18px;line-height:27px;font-style:italic;font-weight:400;color:#1c1915;">{{FRASE_DE_EFEITO}}</p></td></tr>
+<tr><td class="px" style="padding:0 40px 24px;"><p class="sr" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;color:#6b6157;">Fontes: <a class="lk" href="{{FONTE_URL}}" style="color:#6e5a47;text-decoration:underline;">{{FONTE_NOME}}</a></p></td></tr>
+<tr><td class="px" align="center" style="padding:0 40px 24px;"><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td></tr>
+<!-- ================= FIM BLOCO: LISTA NUMERADA ================= -->
+<!-- ================= INÍCIO BLOCO: ACHISMO × EVIDÊNCIA (duas colunas) ================= -->
+<tr><td class="px" style="padding:0 40px 16px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">Achismo zero</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><h2 class="hd s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">{{ACHISMO_TITULO}}</h2></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="stack bs" width="50%" valign="top" bgcolor="#f3f1ec" style="background-color:#f3f1ec;padding:22px;">
+<p class="lb" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">O achismo</p>
+<p class="tx" style="margin:10px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">{{ACHISMO_TEXTO}}</p>
+</td>
+<td class="sp12" width="12" style="width:12px;font-size:1px;line-height:1px;">&nbsp;</td>
+<td class="stack" width="50%" valign="top" bgcolor="#0f0e0c" style="background-color:#0f0e0c;padding:22px;">
+<p style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;color:#ffdfb6;">A evidência</p>
+<p style="margin:10px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#ffffff;">{{EVIDENCIA_TEXTO}}</p>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="px" style="padding:0 40px 24px;"><p class="sr" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;color:#6b6157;">Do blog da Dra. Érica: <a class="lk" href="{{LINK_URL}}" style="color:#6e5a47;text-decoration:underline;">{{LINK_TEXTO}}</a></p></td></tr>
+<tr><td class="px" align="center" style="padding:0 40px 24px;"><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td></tr>
+<!-- ================= FIM BLOCO: ACHISMO × EVIDÊNCIA ================= -->
+<!-- ================= INÍCIO BLOCO: CLUBE DO LIVRO ================= -->
+<tr><td class="px" style="padding:0 40px 18px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">Clube do Livro</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 18px;"><h2 class="hd s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">O que o time está estudando?</h2></td></tr>
+<tr><td class="px" style="padding:0 40px 18px;">
+<table role="presentation" class="bs" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#f3f1ec" style="background-color:#f3f1ec;">
+<tr><td class="box" style="padding:24px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="stack sg16" width="128" valign="top" style="width:128px;"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAANSURBVBhXY7h77fR/AAiQA34UVuC7AAAAAElFTkSuQmCC" width="104" height="155" alt="Capa do livro {{LIVRO_TITULO}}, de {{LIVRO_AUTOR}}" style="display:block;width:104px;height:155px;border:0;outline:none;text-decoration:none;"></td>
+<td class="stack" valign="top">
+<p class="lb" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">O livro da vez</p>
+<p class="tx s" style="margin:8px 0 0;font-family:'Libre Caslon Text',Georgia,serif;font-size:24px;line-height:31px;font-weight:700;color:#1c1915;">{{LIVRO_TITULO}}</p>
+<p class="tx" style="margin:8px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:23px;color:#2b2620;">de {{LIVRO_AUTOR}}</p>
+<p class="sr" style="margin:8px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;color:#6b6157;">Leitura da semana: {{LIVRO_LEITURA}}</p>
+<p class="sr" style="margin:8px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;color:#6b6157;">Resumo de {{LIVRO_RESUMO_POR}}.</p>
+</td>
+</tr></table>
+</td></tr></table>
+</td></tr>
+<tr><td class="px" style="padding:0 40px 18px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>A ideia central.</b> {{LIVRO_IDEIA_CENTRAL}}</p></td></tr>
+<tr><td class="px" style="padding:0 40px 24px;"><p class="tx s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:20px;line-height:29px;font-style:italic;font-weight:400;color:#1c1915;">“{{LIVRO_CITACAO}}”</p></td></tr>
+<tr><td class="px" align="center" style="padding:0 40px 24px;"><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td></tr>
+<!-- ================= FIM BLOCO: CLUBE DO LIVRO ================= -->
+<!-- ================= INÍCIO BLOCO: COMUNICADOS INTERNOS (Casa Belon) ================= -->
+<tr><td class="px" style="padding:0 40px 16px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">Casa Belon</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><h2 class="hd s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">Por dentro da casa</h2></td></tr>
+<tr><td class="px" style="padding:0 40px 12px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>{{COMUNICADO_TITULO}}</b> {{COMUNICADO_TEXTO}}</p></td></tr>
+<!-- Quadro de 4 indicadores (opcional). O 4º fica em destaque escuro. -->
+<tr><td class="px" style="padding:0 40px 16px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="stack" width="50%" valign="top">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="bs" width="50%" valign="top" bgcolor="#f3f1ec" style="background-color:#f3f1ec;padding:14px 16px;"><p class="lb" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">{{QUADRO_ROTULO_1}}</p><p class="tx s" style="margin:6px 0 0;font-family:'Libre Caslon Display',Georgia,serif;font-size:30px;line-height:30px;mso-line-height-rule:exactly;color:#1c1915;">{{QUADRO_VALOR_1}}</p></td>
+<td class="bs" width="50%" valign="top" bgcolor="#f3f1ec" style="background-color:#f3f1ec;padding:14px 16px;border-left:2px solid #ddd6cb;"><p class="lb" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">{{QUADRO_ROTULO_2}}</p><p class="tx s" style="margin:6px 0 0;font-family:'Libre Caslon Display',Georgia,serif;font-size:30px;line-height:30px;mso-line-height-rule:exactly;color:#1c1915;">{{QUADRO_VALOR_2}}</p></td>
+</tr></table>
+</td>
+<td class="stack gt" width="50%" valign="top" style="border-left:2px solid #ddd6cb;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="bs" width="50%" valign="top" bgcolor="#f3f1ec" style="background-color:#f3f1ec;padding:14px 16px;"><p class="lb" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">{{QUADRO_ROTULO_3}}</p><p class="tx s" style="margin:6px 0 0;font-family:'Libre Caslon Display',Georgia,serif;font-size:30px;line-height:30px;mso-line-height-rule:exactly;color:#1c1915;">{{QUADRO_VALOR_3}}</p></td>
+<td width="50%" valign="top" bgcolor="#0f0e0c" style="background-color:#0f0e0c;padding:14px 16px;border-left:2px solid #ddd6cb;"><p style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;color:#ffdfb6;">{{QUADRO_ROTULO_4}}</p><p class="s" style="margin:6px 0 0;font-family:'Libre Caslon Display',Georgia,serif;font-size:30px;line-height:30px;mso-line-height-rule:exactly;color:#ffffff;">{{QUADRO_VALOR_4}}</p></td>
+</tr></table>
+</td>
+</tr></table>
+</td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>Aniversariantes de {{MES}}.</b>&nbsp;<span class="ph" style="background-color:#fff3df;color:#6e5a47;font-weight:700;">{{NOME}} ({{DIA}})</span> · <span class="ph" style="background-color:#fff3df;color:#6e5a47;font-weight:700;">{{NOME}} ({{DIA}})</span></p></td></tr>
+<tr><td class="px" style="padding:0 40px 24px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>{{AVISO_TITULO}}</b>&nbsp;<span class="ph" style="background-color:#fff3df;color:#6e5a47;font-weight:700;">{{AVISO_TEXTO}}</span></p></td></tr>
+<tr><td class="px" align="center" style="padding:0 40px 24px;"><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td></tr>
+<!-- ================= FIM BLOCO: COMUNICADOS INTERNOS ================= -->
+<!-- ================= INÍCIO BLOCO: BASTIDORES (duas fotos) + AGENDA ================= -->
+<tr><td class="px" style="padding:0 40px 16px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">Bastidores da Dra.</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><h2 class="hd s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">{{BASTIDORES_TITULO}}</h2></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="stack np sg12" width="50%" valign="top" style="padding-right:6px;"><img class="fimg" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAKCAYAAAC9vt6cAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAaSURBVChTY7h77fR/SjADugCpeNSAUQNAGACeNi4/OWW+XQAAAABJRU5ErkJggg==" width="274" height="171" alt="{{FOTO_1_DESCRICAO}}" style="display:block;width:100%;max-width:274px;height:auto;border:0;outline:none;text-decoration:none;"></td>
+<td class="stack np" width="50%" valign="top" style="padding-left:6px;"><img class="fimg" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAKCAYAAAC9vt6cAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAAaSURBVChTY7h77fR/SjADugCpeNSAUQNAGACeNi4/OWW+XQAAAABJRU5ErkJggg==" width="274" height="171" alt="{{FOTO_2_DESCRICAO}}" style="display:block;width:100%;max-width:274px;height:auto;border:0;outline:none;text-decoration:none;"></td>
+</tr></table>
+</td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>{{BASTIDOR_TITULO}}</b> {{BASTIDOR_TEXTO}}</p></td></tr>
+<!-- AGENDA: uma data por linha, separadas por <br> -->
+<tr><td class="px" style="padding:0 40px 24px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;"><b>Agenda.</b>&nbsp;<span class="ph" style="background-color:#fff3df;color:#6e5a47;font-weight:700;">{{DATA}} - {{COMPROMISSO}}</span><br><span class="ph" style="background-color:#fff3df;color:#6e5a47;font-weight:700;">{{DATA}} - {{COMPROMISSO}}</span></p></td></tr>
+<!-- ================= FIM BLOCO: BASTIDORES + AGENDA ================= -->
+<!-- ================= INÍCIO BLOCO: RITUAL DA SEMANA (caixa creme) ================= -->
+<tr><td class="px" style="padding:0 40px 24px;">
+<table role="presentation" class="bc" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#ffdfb6" style="background-color:#ffdfb6;">
+<tr><td class="box" style="padding:28px;">
+<p class="lb" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">Ritual da semana</p>
+<h2 class="hd s" style="margin:16px 0 0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">{{RITUAL_TITULO}}</h2>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px;">
+<tr><td width="36" valign="baseline" class="nm s" style="width:36px;padding-bottom:12px;font-family:'Libre Caslon Display',Georgia,serif;font-size:24px;line-height:25px;color:#6e5a47;">1</td><td valign="baseline" class="tx" style="padding-bottom:12px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">{{PASSO_1}}</td></tr>
+<tr><td width="36" valign="baseline" class="nm s" style="width:36px;font-family:'Libre Caslon Display',Georgia,serif;font-size:24px;line-height:25px;color:#6e5a47;">2</td><td valign="baseline" class="tx" style="font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">{{PASSO_2}}</td></tr>
+</table>
+<p class="tx" style="margin:16px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;">{{RITUAL_FECHAMENTO}}</p>
+</td></tr></table>
+</td></tr>
+<!-- ================= FIM BLOCO: RITUAL DA SEMANA ================= -->
+<!-- ================= INÍCIO BLOCO: PARA LEVAR NA SEMANA (4 cards) ================= -->
+<tr><td class="px" style="padding:0 40px 18px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">Para levar na semana</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 24px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td class="stack np sg24" width="50%" valign="top" style="padding:0 14px 24px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:2px solid #ae8663;padding-top:12px;">
+<p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;color:#1c1915;">Para ler</p>
+<p class="tx" style="margin:6px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:23px;color:#2b2620;">{{PARA_LER}} <a class="lk" href="{{PARA_LER_URL}}" style="color:#6e5a47;text-decoration:underline;">{{PARA_LER_LINK}}</a></p>
+</td></tr></table></td>
+<td class="stack np sg24" width="50%" valign="top" style="padding:0 0 24px 14px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:2px solid #ae8663;padding-top:12px;">
+<p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;color:#1c1915;">Para ouvir</p>
+<p class="tx" style="margin:6px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:23px;color:#2b2620;">{{PARA_OUVIR}} <a class="lk" href="{{PARA_OUVIR_URL}}" style="color:#6e5a47;text-decoration:underline;">{{PARA_OUVIR_LINK}}</a></p>
+</td></tr></table></td>
+</tr>
+<tr>
+<td class="stack np sg24" width="50%" valign="top" style="padding:0 14px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:2px solid #ae8663;padding-top:12px;">
+<p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;color:#1c1915;">Para assistir</p>
+<p class="tx" style="margin:6px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:23px;color:#2b2620;">{{PARA_ASSISTIR}} <a class="lk" href="{{PARA_ASSISTIR_URL}}" style="color:#6e5a47;text-decoration:underline;">{{PARA_ASSISTIR_LINK}}</a></p>
+</td></tr></table></td>
+<td class="stack np" width="50%" valign="top" style="padding:0 0 0 14px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-top:2px solid #ae8663;padding-top:12px;">
+<p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;color:#1c1915;">Para presentear</p>
+<p class="tx" style="margin:6px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:23px;color:#2b2620;">{{PARA_PRESENTEAR}}</p>
+</td></tr></table></td>
+</tr>
+</table>
+</td></tr>
+<tr><td class="px" align="center" style="padding:0 40px 24px;"><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td></tr>
+<!-- ================= FIM BLOCO: PARA LEVAR NA SEMANA ================= -->
+<!-- ================= INÍCIO BLOCO: TERMÔMETRO (votação com 4 botões) =================
+     Cada botão é um link. Use o link do Google Forms (pode ser o mesmo nos 4 botões ou,
+     com "link pré-preenchido" do Forms, um link diferente para cada opção). -->
+<tr><td class="px" style="padding:0 40px 16px;"><table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td width="24" valign="middle" style="width:24px;"><table role="presentation" width="24" cellpadding="0" cellspacing="0" border="0"><tr><td height="2" bgcolor="#ae8663" style="height:2px;background-color:#ae8663;font-size:1px;line-height:2px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td><td valign="middle" class="lb" style="padding-left:10px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:11px;line-height:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#6e5a47;">Termômetro</td></tr></table></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;"><h2 class="hd s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:30px;line-height:36px;font-weight:700;color:#1c1915;">{{VOTACAO_PERGUNTA}}</h2></td></tr>
+<tr><td class="px" style="padding:0 40px 16px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td class="stack np sg10" width="50%" valign="top" style="padding:0 5px 10px 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td class="vb" bgcolor="#ffffff" style="background-color:#ffffff;border:1px solid #c9bfb2;mso-padding-alt:14px 16px;"><a class="vb" href="{{VOTO_URL_1}}" target="_blank" rel="noopener" style="display:block;padding:14px 16px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:20px;font-weight:500;color:#1c1915;text-decoration:none;">{{VOTO_OPCAO_1}}</a></td></tr></table></td>
+<td class="stack np" width="50%" valign="top" style="padding:0 0 10px 5px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td class="vb" bgcolor="#ffffff" style="background-color:#ffffff;border:1px solid #c9bfb2;mso-padding-alt:14px 16px;"><a class="vb" href="{{VOTO_URL_2}}" target="_blank" rel="noopener" style="display:block;padding:14px 16px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:20px;font-weight:500;color:#1c1915;text-decoration:none;">{{VOTO_OPCAO_2}}</a></td></tr></table></td>
+</tr>
+<tr>
+<td class="stack np sg10" width="50%" valign="top" style="padding:0 5px 0 0;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td class="vb" bgcolor="#ffffff" style="background-color:#ffffff;border:1px solid #c9bfb2;mso-padding-alt:14px 16px;"><a class="vb" href="{{VOTO_URL_3}}" target="_blank" rel="noopener" style="display:block;padding:14px 16px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:20px;font-weight:500;color:#1c1915;text-decoration:none;">{{VOTO_OPCAO_3}}</a></td></tr></table></td>
+<td class="stack np" width="50%" valign="top" style="padding:0 0 0 5px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td class="vb" bgcolor="#ffffff" style="background-color:#ffffff;border:1px solid #c9bfb2;mso-padding-alt:14px 16px;"><a class="vb" href="{{VOTO_URL_4}}" target="_blank" rel="noopener" style="display:block;padding:14px 16px;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:15px;line-height:20px;font-weight:500;color:#1c1915;text-decoration:none;">{{VOTO_OPCAO_4}}</a></td></tr></table></td>
+</tr>
+</table>
+</td></tr>
+<tr><td class="px" style="padding:0 40px 24px;"><p class="sr" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:18px;font-weight:500;color:#6b6157;">Para votar, clique em uma das opções e responda o Termômetro no Forms. O resultado sai na próxima edição com os comentários mais certeiros de quem lê.</p></td></tr>
+<tr><td class="px" align="center" style="padding:0 40px 24px;"><table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" aria-hidden="true"><tr><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td><td width="10" style="width:10px;font-size:1px;line-height:5px;">&nbsp;</td><td width="5" height="5" bgcolor="#ae8663" style="width:5px;height:5px;border-radius:50%;background-color:#ae8663;font-size:1px;line-height:5px;mso-line-height-rule:exactly;">&nbsp;</td></tr></table></td></tr>
+<!-- ================= FIM BLOCO: TERMÔMETRO ================= -->
+<!-- ================= INÍCIO BLOCO: ENCERRAMENTO (não remover) ================= -->
+<tr><td class="px" style="padding:0 40px 14px;"><p class="tx" style="margin:0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:16px;line-height:25px;color:#2b2620;text-align:center;">O <b>Belon News</b> é a newsletter semanal da Érica Belon Escola de Negócios, escrita para o nosso time e para as empresas que caminham com a consultoria. Chega toda segunda, às 7h37. Tem pauta, elogio ou crítica? Responda este e-mail ou fale com <span class="ph" style="background-color:#fff3df;color:#6e5a47;padding:0 4px;border-radius:3px;font-weight:600;">{{CONTATO_NOME}}.</span></p></td></tr>
+<tr><td class="px" style="padding:0 40px 40px;"><p class="tx s" style="margin:0;font-family:'Libre Caslon Text',Georgia,serif;font-size:26px;line-height:34px;font-style:italic;font-weight:400;color:#1c1915;text-align:center;">até a próxima sinapse.</p></td></tr>
+<!-- ================= FIM BLOCO: ENCERRAMENTO ================= -->
+<!-- ================= INÍCIO BLOCO: RODAPÉ (não remover) ================= -->
+<tr><td class="hpx" align="center" bgcolor="#0f0e0c" style="background-color:#0f0e0c;padding:28px 40px;text-align:center;">
+<p class="s" style="margin:0;font-family:'Libre Caslon Display',Georgia,serif;font-size:22px;line-height:22px;mso-line-height-rule:exactly;font-weight:400;letter-spacing:2px;text-transform:uppercase;color:#ffffff;">Belon News</p>
+<p style="margin:10px 0 0;font-family:'Plus Jakarta Sans','Segoe UI',Arial,sans-serif;font-size:12px;line-height:19px;font-weight:500;color:#cacac9;">{{RODAPE}}</p>
+</td></tr>
+<!-- ================= FIM BLOCO: RODAPÉ ================= -->
+</table>
+<!--[if mso]></td></tr></table><![endif]-->
+</td></tr>
+</table>
+</div>
+</body>
+</html>
